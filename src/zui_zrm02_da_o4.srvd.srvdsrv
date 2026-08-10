@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for ZRM02_DA'
+define service ZUI_ZRM02_DA_O4 {
+  expose ZCE_ZRM02_DA as ZRM02_DA;
+}
